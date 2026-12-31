@@ -72,7 +72,7 @@ class ShardFileGenerator
       },
       "carbon" => {
         "github"  => "luckyframework/carbon",
-        "version" => "~> 0.6.0",
+        "version" => "~> 0.6.1",
       },
       "carbon_sendgrid_adapter" => {
         "github"  => "luckyframework/carbon_sendgrid_adapter",
@@ -97,7 +97,7 @@ class ShardFileGenerator
       },
       "jwt" => {
         "github"  => "crystal-community/jwt",
-        "version" => "~> 1.6.1",
+        "version" => "~> 2.2.0",
       },
     }
   end
